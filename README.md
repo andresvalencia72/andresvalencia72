@@ -1,67 +1,41 @@
-<div align="center">
-  <sub><strong>English</strong> · <a href="README.es.md">Español</a></sub>
-</div>
+[English](README.md) · [Español](README.es.md)
 
-<h1 align="center">Andrés Valencia</h1>
-<p align="center"><strong>Full Stack Developer</strong></p>
+# Andrés Valencia — Full Stack Developer
 
-<p align="center">
-  I build web applications end to end — interface, API, database and deployment.
-</p>
+I build production web applications and backend services with **TypeScript, React, Angular, Node.js/NestJS and Java/Spring Boot**. Based in Tarragona, Spain. Available for full stack, backend or frontend roles: on-site in Tarragona, hybrid in Barcelona or remote in Spain.
 
-<p align="center">
-  <sub>Based in Tarragona · Spanish / English</sub>
-</p>
+[LinkedIn](https://www.linkedin.com/in/andres-felipe-valencia-ariza/) · [Portfolio](https://razonko.com/) · [Contact](mailto:andresvalencia7270@gmail.com)
 
----
+## Selected engineering work
 
-<h3 align="center">Experience</h3>
+- **Real-time collaboration:** developed React and NestJS components for a B2B learning platform, extending WebRTC one-to-one calls to group calls with mediasoup (SFU). Validated a five-participant call with screen sharing.
+- **Emergency coordination:** developed Java/Spring Boot services and an Angular dashboard for a system used in real operations. Integrated PostGIS to identify available units by geographic coverage, role-based permissions and real-time notifications.
+- **Delivery and quality:** proposed test-first development, configured GitLab CI/CD with automated tests and Docker, and supported onboarding two developers.
+- **E-commerce:** delivered two PrestaShop modules and a WooCommerce plugin; replaced manual FTP deployment steps with GitHub Actions.
 
-**Full Stack Developer** · Estudio Ayllon — Apr 2026 – Oct 2026<br>
-Built WooCommerce/PrestaShop features and automated deployments using GitHub Actions.
+Professional client code is private. These summaries describe my contributions without exposing customer data.
 
-**Software Developer** · Codesian Software Tech — Feb 2025 – Apr 2026<br>
-Built group video calls with React, NestJS and WebRTC/mediasoup, and built Java/Spring Boot services and an Angular dashboard for emergency coordination using PostGIS. Worked with Docker, GitLab CI/CD and automated tests.
+## Public code: PlantOps
 
-**Software Development Intern** · Codesian Software Tech — Mar – May 2024<br>
-Curricular internship as part of the Higher Vocational Diploma in Web Application Development.
+[**PlantOps — industrial maintenance management**](https://github.com/andresvalencia72/plantops) is a personal software engineering project in active development, designed around multi-tenant domain rules, authorization and auditable workflows.
 
----
+Explore the [NestJS API](https://github.com/andresvalencia72/plantops/tree/main/apps/api), [React frontend](https://github.com/andresvalencia72/plantops/tree/main/apps/web), [architecture and decisions](https://github.com/andresvalencia72/plantops/blob/main/docs/README.md) and [incident E2E testing approach](https://github.com/andresvalencia72/plantops/blob/main/docs/quality/incident-report-browser-e2e.md). Code and tests are on `main`; no public deployment is claimed.
 
-<h3 align="center">Stack</h3>
+## Technical focus
 
-<p align="center">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1f2937?style=flat-square&logo=javascript&logoColor=F7DF1E">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1f2937?style=flat-square&logo=typescript&logoColor=3178C6">
-  <img alt="React" src="https://img.shields.io/badge/React-1f2937?style=flat-square&logo=react&logoColor=61DAFB">
-  <img alt="Angular" src="https://img.shields.io/badge/Angular-1f2937?style=flat-square&logo=angular&logoColor=DD0031">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-1f2937?style=flat-square&logo=nodedotjs&logoColor=5FA04E">
-  <img alt="NestJS" src="https://img.shields.io/badge/NestJS-1f2937?style=flat-square&logo=nestjs&logoColor=E0234E">
-  <br>
-  <img alt="Java" src="https://img.shields.io/badge/Java-1f2937?style=flat-square&logo=openjdk&logoColor=ED8B00">
-  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-1f2937?style=flat-square&logo=springboot&logoColor=6DB33F">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1f2937?style=flat-square&logo=postgresql&logoColor=4169E1">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-1f2937?style=flat-square&logo=docker&logoColor=2496ED">
-  <img alt="Git" src="https://img.shields.io/badge/Git-1f2937?style=flat-square&logo=git&logoColor=F05032">
-</p>
+| Area | Technologies |
+| --- | --- |
+| Frontend | React, Angular, TypeScript, JavaScript |
+| Backend | Node.js, NestJS, Java, Spring Boot, REST APIs |
+| Data | SQL, PostgreSQL, PostGIS |
+| Delivery | Git, Docker, GitLab CI/CD, GitHub Actions, TDD |
+| Additional | WebRTC, WebSockets, Capacitor |
 
----
+## Experience and education
 
-<h3 align="center">Project in progress</h3>
+- **Estudio Ayllón** — Full Stack Developer · Apr–Oct 2026
+- **Codesian Software Tech** — Software Developer · Feb 2025–Apr 2026
+- **Codesian Software Tech** — Curricular internship · Mar–May 2024
+- **Higher Vocational Diploma in Web Application Development (DAW)** · 2022–2024
 
-**[PlantOps](https://github.com/andresvalencia72/plantops)** — Industrial maintenance management with assets, incidents and work orders. An engineering project using React/TypeScript and NestJS, focusing on domain rules, authorization, traceability and tests.
-
-**Current status:** implementation lives in [stacked development PRs](https://github.com/andresvalencia72/plantops/pulls?q=is%3Apr+is%3Aopen); `main` currently contains documentation. Work in progress, not a released product.
-
----
-
-<h3 align="center">Contact</h3>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/andres-felipe-valencia-ariza/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1f2937?style=flat-square&logo=linkedin&logoColor=0A66C2"></a>
-  <a href="https://razonko.com/"><img alt="Razonko" src="https://img.shields.io/badge/Razonko-1f2937?style=flat-square&logo=googlechrome&logoColor=FFFFFF"></a>
-  <a href="mailto:andresvalencia7270@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1f2937?style=flat-square&logo=gmail&logoColor=EA4335"></a>
-  <a href="https://www.youtube.com/@Razonko-r7h"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-1f2937?style=flat-square&logo=youtube&logoColor=FF0000"></a>
-</p>
-
-<p align="center"><sub>andresvalencia7270@gmail.com</sub></p>
+Selected training: [Advanced Java](https://cursos.devtalles.com/certificates/2g11uiusnt), [Design Patterns](https://cursos.devtalles.com/certificates/shpsa1cfuz) and [NestJS & Microservices](https://cursos.devtalles.com/certificates/hvaoffazur). Spanish native · English B2.
