@@ -19,7 +19,9 @@ El código profesional de clientes es privado. Estas descripciones resumen mis a
 
 [**PlantOps — gestión de mantenimiento industrial**](https://github.com/andresvalencia72/plantops) es un proyecto personal de ingeniería de software en desarrollo activo, orientado a reglas de dominio multiempresa, autorización y flujos auditables.
 
-Explora la [API NestJS](https://github.com/andresvalencia72/plantops/tree/main/apps/api), el [frontend React](https://github.com/andresvalencia72/plantops/tree/main/apps/web), las [decisiones de arquitectura](https://github.com/andresvalencia72/plantops/blob/main/docs/README.md) y el [enfoque de pruebas E2E de incidencias](https://github.com/andresvalencia72/plantops/blob/main/docs/quality/incident-report-browser-e2e.md). El código y las pruebas están en `main`; no se presenta como producto desplegado públicamente.
+Explora la [API NestJS](https://github.com/andresvalencia72/plantops/tree/main/apps/api), el [frontend React](https://github.com/andresvalencia72/plantops/tree/main/apps/web), las [decisiones de arquitectura](https://github.com/andresvalencia72/plantops/blob/main/docs/README.md) y el [enfoque de pruebas E2E de incidencias](https://github.com/andresvalencia72/plantops/blob/main/docs/quality/incident-report-browser-e2e.md). 
+
+**[Abrir demo interactiva](https://razonko.com/demos/plantops/)** · [26/26 E2E reales aislados](https://github.com/andresvalencia72/plantops/actions/runs/48770843754) · [Verificación pública en Chrome](https://github.com/andresvalencia72/portfolio/actions/runs/48773598208). La demo publicada utiliza datos ficticios; no es el producto autenticado.
 
 ## Competencias técnicas
 

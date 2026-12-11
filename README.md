@@ -19,7 +19,9 @@ Professional client code is private. These summaries describe my contributions w
 
 [**PlantOps — industrial maintenance management**](https://github.com/andresvalencia72/plantops) is a personal software engineering project in active development, designed around multi-tenant domain rules, authorization and auditable workflows.
 
-Explore the [NestJS API](https://github.com/andresvalencia72/plantops/tree/main/apps/api), [React frontend](https://github.com/andresvalencia72/plantops/tree/main/apps/web), [architecture and decisions](https://github.com/andresvalencia72/plantops/blob/main/docs/README.md) and [incident E2E testing approach](https://github.com/andresvalencia72/plantops/blob/main/docs/quality/incident-report-browser-e2e.md). Code and tests are on `main`; no public deployment is claimed.
+Explore the [NestJS API](https://github.com/andresvalencia72/plantops/tree/main/apps/api), [React frontend](https://github.com/andresvalencia72/plantops/tree/main/apps/web), [architecture and decisions](https://github.com/andresvalencia72/plantops/blob/main/docs/README.md) and [incident E2E testing approach](https://github.com/andresvalencia72/plantops/blob/main/docs/quality/incident-report-browser-e2e.md). 
+
+**[Open the interactive demo](https://razonko.com/demos/plantops/)** · [26/26 isolated real E2E checks](https://github.com/andresvalencia72/plantops/actions/runs/48770843754) · [Public Chrome verification](https://github.com/andresvalencia72/portfolio/actions/runs/48773598208). The public demo uses synthetic data; it is not the authenticated product.
 
 ## Technical focus
 
